@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julien Delavande</title>
+    <meta name="description" content="Julien Delavande - ML Engineer at Mistral AI">
+    <link rel="icon" href="img/favicon.png" type="image/x-icon">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-S6GBB2TQM4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-S6GBB2TQM4');
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">jd<span class="accent">.</span></a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#research" class="nav-link">Research</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+            <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#research" class="mobile-link">Research</a>
+        <a href="#blog" class="mobile-link">Blog</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <main>
+        <!-- Hero / About -->
+        <section id="about" class="section hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-greeting">Hi, I'm</p>
+                    <h1 class="hero-name">Julien Delavande</h1>
+                    <p class="hero-role">ML Engineer <span class="accent">@</span> Mistral AI</p>
+                    <p class="hero-desc">
+                        Graduate from ISAE-SUPAERO and ENS Paris-Saclay (MVA). 
+                        Working at the intersection of research and applied ML, from theoretical models to production deployment.
+                    </p>
+                    <div class="hero-links">
+                        <a href="mailto:juliendelavande@gmail.fr" class="social-link" title="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </a>
+                        <a href="https://github.com/juliendelavande/" target="_blank" class="social-link" title="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/juliendelavande/" target="_blank" class="social-link" title="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://scholar.google.com/citations?user=lshEkvIAAAAJ&hl=fr" target="_blank" class="social-link" title="Google Scholar">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                        </a>
+                        <a href="data/Julien_Delavande_CV.pdf" target="_blank" class="social-link" title="CV">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-subtitle">Recent deployed work</p>
+                <div class="card-grid">
+                    <a href="https://huggingface.co/spaces/jdelavande/mcp_agent_attacker" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                        </div>
+                        <h3 class="card-title">Attacker Agent</h3>
+                        <p class="card-desc">LLM-powered agent exploiting bank vulnerabilities automatically.</p>
+                        <span class="card-arrow">&rarr;</span>
+                    </a>
+                    <a href="https://huggingface.co/spaces/jdelavande/hack_me_mcp" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        </div>
+                        <h3 class="card-title">Vulnerable Bank</h3>
+                        <p class="card-desc">Try to hack the vulnerable bank built for this project.</p>
+                        <span class="card-arrow">&rarr;</span>
+                    </a>
+                    <a href="https://jdelavande-chat-ui-energy.hf.space/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <h3 class="card-title">Chat UI Energy</h3>
+                        <p class="card-desc">Measure and visualize LLM chat energy consumption live.</p>
+                        <span class="card-arrow">&rarr;</span>
+                    </a>
+                    <a href="https://optibet.delavande.fr/" target="_blank" class="card">
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>
+                        </div>
+                        <h3 class="card-title">Sports Betting Optimizer</h3>
+                        <p class="card-desc">Bankroll optimization with ML, deployed on Kubernetes.</p>
+                        <span class="card-arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research -->
+        <section id="research" class="section">
+            <div class="container">
+                <h2 class="section-title">Research</h2>
+                <p class="section-subtitle">Selected publications and reports</p>
+                <div class="research-list">
+                    <a href="https://arxiv.org/abs/2509.19222" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">NeurIPS 2025 (oral)</span>
+                            <span class="research-year">2025</span>
+                        </div>
+                        <h3 class="research-title">Video Killed the Energy Budget</h3>
+                        <p class="research-desc">Characterizing the Latency and Power Regimes of Open Text-to-Video Models.</p>
+                    </a>
+                    <a href="data/DELAVANDE_JULIEN_RAPPORT.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Internship</span>
+                            <span class="research-year">2025</span>
+                        </div>
+                        <h3 class="research-title">MVA-HuggingFace Internship Report</h3>
+                        <p class="research-desc">Energy and latency optimization for LLM inference and text-to-video generation.</p>
+                    </a>
+                    <a href="data/Altegrad_report.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Course project</span>
+                            <span class="research-year">2025</span>
+                        </div>
+                        <h3 class="research-title">Graph Generation via Text</h3>
+                        <p class="research-desc">Generating graph structures from natural language statistics (Altegrad Challenge).</p>
+                    </a>
+                    <a href="data/Bayesian_Ml_report.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Course project</span>
+                            <span class="research-year">2025</span>
+                        </div>
+                        <h3 class="research-title">Bayesian ReLU Confidence</h3>
+                        <p class="research-desc">Improving calibration with Laplace approximations and closed-form corrections.</p>
+                    </a>
+                    <a href="data/Generative_Classifiers_project_report.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Course project</span>
+                            <span class="research-year">2025</span>
+                        </div>
+                        <h3 class="research-title">Robustness of Generative Classifiers</h3>
+                        <p class="research-desc">Evaluating robustness under adversarial attacks like FGSM, PGD, CW.</p>
+                    </a>
+                    <a href="data/LLM_Poker_MVA.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Course project</span>
+                            <span class="research-year">2024</span>
+                        </div>
+                        <h3 class="research-title">Poker with Transformers</h3>
+                        <p class="research-desc">Exploring LLMs for strategic decision-making in poker environments.</p>
+                    </a>
+                    <a href="data/Mini_Project__ML_for_Time_Series____MVA_2024_2025.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Course project</span>
+                            <span class="research-year">2025</span>
+                        </div>
+                        <h3 class="research-title">Graphs for COVID Forecasting</h3>
+                        <p class="research-desc">Learning graph topologies for improved time-series prediction.</p>
+                    </a>
+                    <a href="data/rapport_Mallah_challenge.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Data challenge</span>
+                            <span class="research-year">2024</span>
+                        </div>
+                        <h3 class="research-title">Train Delay Prediction</h3>
+                        <p class="research-desc">Data challenge with SNCF on real-time train delay forecasting.</p>
+                    </a>
+                    <a href="data/TokenCompose_project_report.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Course project</span>
+                            <span class="research-year">2024</span>
+                        </div>
+                        <h3 class="research-title">TokenCompose: Guided Diffusion</h3>
+                        <p class="research-desc">Improving text-to-image alignment with token-level supervision.</p>
+                    </a>
+                    <a href="data/master_thesis_julien_delavande_supaero.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Master thesis</span>
+                            <span class="research-year">2024</span>
+                        </div>
+                        <h3 class="research-title">Optimized Sports Betting System</h3>
+                        <p class="research-desc">Utility-based bankroll allocation and real-time deployment on Kubernetes (AKS).</p>
+                    </a>
+                    <a href="data/PIE_Rapport_technique_final.pdf" target="_blank" class="research-item">
+                        <div class="research-meta">
+                            <span class="research-badge">Engineering project</span>
+                            <span class="research-year">2024</span>
+                        </div>
+                        <h3 class="research-title">EEG-Stroke: Intention Detection for Rehab</h3>
+                        <p class="research-desc">Detection of movement intention in EEG for neurofeedback rehab (CHU Toulouse).</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog -->
+        <section id="blog" class="section">
+            <div class="container">
+                <h2 class="section-title">Blog</h2>
+                <p class="section-subtitle">Thoughts and write-ups</p>
+                <div class="blog-list">
+                    <a href="blog/articles/retex-stage-mva/" class="blog-item">
+                        <div class="blog-date">Oct 2025</div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">Breathless: My Research Internship Hunt</h3>
+                            <p class="blog-desc">From Datadog to Hugging Face, a detailed chronicle of my 2025 internship hunt - doubts, strategy, failures, and four final offers.</p>
+                            <span class="blog-meta">12 min read</span>
+                        </div>
+                    </a>
+                    <a href="https://huggingface.co/blog/jdelavande/agent-hackathon" target="_blank" class="blog-item">
+                        <div class="blog-date">Jun 2025</div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">Building a Vulnerable Bank MCP - Then Automating an Agent to Hack It</h3>
+                            <p class="blog-desc">How we designed a vulnerable banking app and used an LLM-powered agent to find and exploit its flaws automatically.</p>
+                            <span class="blog-meta">8 min read</span>
+                        </div>
+                    </a>
+                    <a href="https://huggingface.co/blog/jdelavande/thank-you-energy" target="_blank" class="blog-item">
+                        <div class="blog-date">Jun 2025</div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">Saying Thank You to a LLM Isn't Free</h3>
+                            <p class="blog-desc">How even a simple "thank you" costs extra compute and energy when interacting with large language models.</p>
+                            <span class="blog-meta">5 min read</span>
+                        </div>
+                    </a>
+                    <a href="blog/articles/optisportbet/" class="blog-item">
+                        <div class="blog-date">Oct 2024</div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">Betting on Data: How to Build a Winning Football Prediction Model</h3>
+                            <p class="blog-desc">Discover how we can use data science to predict football match outcomes and optimize betting strategies.</p>
+                            <span class="blog-meta">10 min read</span>
+                        </div>
+                    </a>
+                    <a href="blog/articles/mistralbluff/" class="blog-item">
+                        <div class="blog-date">Sep 2024</div>
+                        <div class="blog-content">
+                            <h3 class="blog-title">Teaching Poker to a Language Model: Fine-Tuning Mistral 7B</h3>
+                            <p class="blog-desc">Teaching Mistral 7B to play poker during the 2024 Mistral Fine-Tuning Hackathon.</p>
+                            <span class="blog-meta">10 min read</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <p class="section-subtitle">Based in Paris, France</p>
+                <div class="contact-grid">
+                    <a href="mailto:juliendelavande@gmail.fr" class="contact-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span class="contact-label">Personal</span>
+                        <span class="contact-value">juliendelavande@gmail.fr</span>
+                    </a>
+                    <a href="mailto:julien.delavande@mistral.ai" class="contact-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span class="contact-label">Professional</span>
+                        <span class="contact-value">julien.delavande@mistral.ai</span>
+                    </a>
+                    <a href="https://github.com/juliendelavande/" target="_blank" class="contact-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">juliendelavande</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/juliendelavande/" target="_blank" class="contact-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">juliendelavande</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Julien Delavande</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
